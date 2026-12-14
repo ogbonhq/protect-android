@@ -1,6 +1,6 @@
-# Ogbon Agent Protection — Android SDK
+# Ogbon Protect — Android SDK
 
-Official sample application, integration guide, release notes, and issue tracker for the **Ogbon Agent Protection Android SDK** (`com.ogbon:protect-android`).
+Official sample application, integration guide, release notes, and issue tracker for the **Ogbon Protect Android SDK** (`com.ogbon:protect-android`).
 
 > **Note on distribution:** The compiled, hardware-attested Ogbon Android SDK binary (`.aar` + native Rust anti-tamper core) is distributed via Ogbon's private Maven registry at `https://pkg.ogbon.com/maven`. Generate a read-only download token anytime in your dashboard at **[my.ogbon.com/agent/keys](https://my.ogbon.com/agent/keys)**.
 
